@@ -33,12 +33,12 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
 
   return createPortal(
     <div
-      className="fixed inset-0 z-[100] flex items-center justify-center bg-[var(--color-ink)]/85 px-3 pb-3 pt-[88px] sm:px-6 sm:pb-6 sm:pt-[96px]"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-(--color-ink)/85 px-3 pb-3 pt-[88px] sm:px-6 sm:pb-6 sm:pt-[96px]"
       onClick={onClose}
       role="presentation"
     >
       <div
-        className="relative flex max-h-full w-full max-w-[640px] flex-col overflow-hidden rounded-[var(--radius-md)] bg-[var(--color-brand-paper)] shadow-[var(--shadow-soft)] md:flex-row md:max-w-[880px]"
+        className="relative flex max-h-full w-full max-w-[640px] flex-col overflow-hidden rounded-md bg-brand-paper shadow-soft md:flex-row md:max-w-[880px]"
         role="dialog"
         aria-modal="true"
         aria-labelledby="product-modal-title"
@@ -47,50 +47,50 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
         <button
           type="button"
           onClick={onClose}
-          className="absolute right-4 top-4 z-10 grid h-11 w-11 place-items-center rounded-md bg-[var(--color-brand-paper)] text-[var(--color-ink)] transition-colors hover:bg-[var(--color-brand-line)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-brand)]"
+          className="absolute right-4 top-4 z-10 grid h-11 w-11 place-items-center rounded-md bg-brand-paper text-(--color-ink) transition-colors hover:bg-(--color-brand-line) focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
           aria-label="Tutup detail produk"
         >
           <X size={20} strokeWidth={2} />
         </button>
 
         <div className="grid min-h-0 flex-1 grid-rows-[auto_minmax(0,1fr)] gap-0 overflow-hidden md:grid-cols-2 md:grid-rows-1">
-          <div className="relative min-h-0 bg-[var(--color-brand-paper)]">
+          <div className="relative min-h-0 bg-brand-paper">
             {Active}
             
           </div>
 
           <div className="flex min-h-0 flex-col gap-4 overflow-y-auto p-6 md:p-8">
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.2em] text-[var(--color-brand-dark)]">
+            <p className="text-[0.72rem] font-bold uppercase tracking-[0.2em] text-brand-dark">
               {CATEGORY_LABELS[product.category]}
             </p>
-            <h3 id="product-modal-title" className="font-[var(--font-heading)] text-[1.8rem] font-black leading-tight tracking-tight text-[var(--color-ink)]">
+            <h3 id="product-modal-title" className="font-(--font-heading) text-[1.8rem] font-black leading-tight tracking-tight text-(--color-ink)">
               {product.name}
             </h3>
 
             <div className="flex flex-wrap items-center gap-2 text-sm">
               {product.price ? (
-                <span className="rounded-[var(--radius-sm)] bg-[var(--color-brand-dark)] px-3 py-2 text-[0.95rem] font-bold text-white">
+                <span className="rounded-sm bg-brand-dark px-3 py-2 text-[0.95rem] font-bold text-white">
                   {product.price}
                 </span>
               ) : (
-                <span className="rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-white px-3 py-2 text-[0.9rem] font-semibold text-[var(--color-text-soft)]">
+                <span className="rounded-sm border border-border bg-white px-3 py-2 text-[0.9rem] font-semibold text-(--color-text-soft)">
                   Harga: tanya admin
                 </span>
               )}
               
             </div>
 
-            <ul className="grid gap-2 text-sm text-[var(--color-text-soft)] sm:grid-cols-2">
-              <li className="flex items-start gap-2 rounded-[var(--radius-sm)] bg-white px-3 py-2.5">
-                <CalendarClock size={16} strokeWidth={1.8} className="mt-0.5 shrink-0 text-[var(--color-brand-dark)]" aria-hidden="true" />
+            <ul className="grid gap-2 text-sm text-(--color-text-soft) sm:grid-cols-2">
+              <li className="flex items-start gap-2 rounded-sm bg-white px-3 py-2.5">
+                <CalendarClock size={16} strokeWidth={1.8} className="mt-0.5 shrink-0 text-brand-dark" aria-hidden="true" />
                 <span>
                   Pesan lewat DM admin · {CONTACT.hours}
                   <br />
-                  <span className="text-[0.8rem] text-[var(--color-muted)]">Minimal order {CONTACT.minOrder}</span>
+                  <span className="text-[0.8rem] text-(--color-muted)">Minimal order {CONTACT.minOrder}</span>
                 </span>
               </li>
-              <li className="flex items-start gap-2 rounded-[var(--radius-sm)] bg-white px-3 py-2.5">
-                <ChevronDown size={16} strokeWidth={1.8} className="mt-0.5 shrink-0 text-[var(--color-brand-dark)]" aria-hidden="true" />
+              <li className="flex items-start gap-2 rounded-sm bg-white px-3 py-2.5">
+                <ChevronDown size={16} strokeWidth={1.8} className="mt-0.5 shrink-0 text-brand-dark" aria-hidden="true" />
                 <span>
                   {product.sizes.length > 0
                     ? `Ukuran tersedia: ${product.sizes.join(" · ")}`
@@ -100,10 +100,10 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
             </ul>
 
             <div>
-              <h4 className="text-[0.75rem] font-bold uppercase tracking-[0.18em] text-[var(--color-muted)]">
+              <h4 className="text-[0.75rem] font-bold uppercase tracking-[0.18em] text-(--color-muted)">
                 Detail produk
               </h4>
-              <p className="mt-2 text-[0.95rem] leading-[1.75] text-[var(--color-text-soft)]">
+              <p className="mt-2 text-[0.95rem] leading-[1.75] text-(--color-text-soft)">
                 {product.description ?? "Detail produk akan ditambahkan setelah foto dan informasi resmi tersedia."}
               </p>
             </div>

@@ -36,7 +36,7 @@ const INFO = [
 
 export default function Contact() {
   return (
-    <section id="contact" className="section bg-[var(--color-brand-paper)]">
+    <section id="contact" className="section bg-brand-paper">
       <div className="container">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
@@ -67,28 +67,28 @@ export default function Contact() {
 
           <div className="lg:col-span-7">
             <Reveal delay={1}>
-              <ul className="border-y border-[var(--color-border)]" role="list">
+              <ul className="border-y border-border" role="list">
                 {INFO.map((item) => (
-                  <li key={item.label} className="flex gap-4 border-b border-[var(--color-border-soft)] py-5 last:border-b-0">
-                    <span className="grid h-11 w-11 shrink-0 place-items-center rounded-[var(--radius-sm)] bg-[var(--color-brand-line)] text-[var(--color-brand-dark)]">
+                  <li key={item.label} className="flex gap-4 border-b border-border-soft py-5 last:border-b-0">
+                    <span className="grid h-11 w-11 shrink-0 place-items-center rounded-sm bg-(--color-brand-line) text-brand-dark">
                       <item.icon size={20} strokeWidth={1.8} aria-hidden="true" />
                     </span>
                     <div>
-                      <p className="text-[0.7rem] font-bold uppercase tracking-[0.16em] text-[var(--color-muted)]">
+                      <p className="text-[0.7rem] font-bold uppercase tracking-[0.16em] text-(--color-muted)">
                         {item.label}
                       </p>
-                      <p className="mt-1 font-[var(--font-heading)] text-[1.05rem] font-bold text-[var(--color-ink)]">
+                      <p className="mt-1 font-(--font-heading) text-[1.05rem] font-bold text-(--color-ink)">
                         {item.value}
                       </p>
-                      <p className="mt-1 text-[0.85rem] text-[var(--color-text-soft)]">{item.detail}</p>
+                      <p className="mt-1 text-[0.85rem] text-(--color-text-soft)">{item.detail}</p>
                     </div>
                   </li>
                 ))}
               </ul>
 
-              <div className="mt-6 flex items-start gap-3 border-l-2 border-[var(--color-brand)] pl-4">
-                <MailWarning size={18} strokeWidth={1.8} className="mt-0.5 shrink-0 text-[var(--color-muted)]" aria-hidden="true" />
-                <p className="text-[0.82rem] leading-relaxed text-[var(--color-text-soft)]">
+              <div className="mt-6 flex items-start gap-3 border-l-2 border-brand pl-4">
+                <MailWarning size={18} strokeWidth={1.8} className="mt-0.5 shrink-0 text-(--color-muted)" aria-hidden="true" />
+                <p className="text-[0.82rem] leading-relaxed text-(--color-text-soft)">
                   Belum ada nomor WhatsApp / email / alamat resmi yang terverifikasi di sini. Semua
                   informasi ditampilkan hanya bila tersedia — untuk sekarang, Instagram DM adalah
                   jalur resmi.

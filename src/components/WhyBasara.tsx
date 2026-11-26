@@ -44,15 +44,15 @@ export default function WhyBasara() {
           <div className="grid gap-6 sm:grid-cols-2 lg:col-span-7">
             {ITEMS.map((item, i) => (
               <Reveal key={item.title} delay={(i + 1) as 1 | 2 | 3}>
-                <div className="flex h-full gap-4 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-white p-6">
-                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-[var(--radius-sm)] bg-[var(--color-brand-line)] text-[var(--color-brand-dark)]">
+                <div className="flex h-full gap-4 rounded-md border border-border bg-white p-6">
+                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-sm bg-(--color-brand-line) text-brand-dark">
                     <item.icon size={20} strokeWidth={1.7} aria-hidden="true" />
                   </span>
                   <div>
-                    <h3 className="font-[var(--font-heading)] text-[1.05rem] font-bold tracking-tight text-[var(--color-ink)]">
+                    <h3 className="font-(--font-heading) text-[1.05rem] font-bold tracking-tight text-(--color-ink)">
                       {item.title}
                     </h3>
-                    <p className="mt-2 text-[0.88rem] leading-[1.65] text-[var(--color-text-soft)]">
+                    <p className="mt-2 text-[0.88rem] leading-[1.65] text-(--color-text-soft)">
                       {item.body}
                     </p>
                   </div>

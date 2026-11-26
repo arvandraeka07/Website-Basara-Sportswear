@@ -31,7 +31,7 @@ export default function App() {
         style={{ transitionDelay: "0ms" }}
       >
         <div className="loader-ring" />
-        <span className="mt-4 text-[0.7rem] font-bold uppercase tracking-[0.22em] text-[var(--color-brand-dark)]">
+        <span className="mt-4 text-[0.7rem] font-bold uppercase tracking-[0.22em] text-brand-dark">
           BASARA SPORTSWEAR
         </span>
       </div>
