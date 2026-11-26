@@ -44,11 +44,7 @@ export default function Products() {
                     <span className="absolute left-3 top-3 rounded-full bg-white px-3 py-1 text-[0.68rem] font-bold uppercase tracking-[0.12em] text-[var(--color-ink)]">
                       {CATEGORY_LABELS[p.category]}
                     </span>
-                    {p.placeholderNote && (
-                      <span className="absolute bottom-3 left-3 right-3 rounded-md bg-[var(--color-ink)]/80 px-3 py-2 text-[0.72rem] font-medium leading-snug text-[var(--color-brand-paper)]">
-                        {p.placeholderNote}
-                      </span>
-                    )}
+
                   </button>
 
                   <div className="flex flex-1 flex-col p-4">

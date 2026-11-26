@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { createPortal } from "react-dom";
-import { CalendarClock, ChevronDown, Tag, X } from "lucide-react";
+import { CalendarClock, ChevronDown, X } from "lucide-react";
 import { CATEGORY_LABELS, CONTACT, type Product } from "../lib/constants";
 
 interface ProductModalProps {
@@ -56,11 +56,7 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
         <div className="grid min-h-0 flex-1 grid-rows-[auto_minmax(0,1fr)] gap-0 overflow-hidden md:grid-cols-2 md:grid-rows-1">
           <div className="relative min-h-0 bg-[var(--color-brand-paper)]">
             {Active}
-            {product.placeholderNote && (
-              <span className="absolute bottom-3 left-3 right-3 rounded-md bg-[var(--color-ink)]/85 px-3 py-2 text-[0.72rem] font-medium leading-snug text-[var(--color-brand-paper)]">
-                {product.placeholderNote}
-              </span>
-            )}
+            
           </div>
 
           <div className="flex min-h-0 flex-col gap-4 overflow-y-auto p-6 md:p-8">
@@ -81,12 +77,7 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
                   Harga: tanya admin
                 </span>
               )}
-              {product.placeholderNote && (
-                <span className="flex items-center gap-1.5 rounded-[var(--radius-sm)] border border-dashed border-[var(--color-border)] px-3 py-2 text-[0.78rem] text-[var(--color-muted)]">
-                  <Tag size={13} strokeWidth={2} aria-hidden="true" />
-                  Detail segera hadir
-                </span>
-              )}
+              
             </div>
 
             <ul className="grid gap-2 text-sm text-[var(--color-text-soft)] sm:grid-cols-2">

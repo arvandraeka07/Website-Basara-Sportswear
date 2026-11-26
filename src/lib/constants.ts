@@ -31,8 +31,6 @@ export interface Product {
   images: string[];
   /** Deskripsi asli. Kosongkan (null) bila belum ada. */
   description: string | null;
-  /** Catatan placeholder yang tampil di kartu, mis. "Foto & detail segera hadir". */
-  placeholderNote?: string;
 }
 
 export const CATEGORY_LABELS: Record<ProductCategory, string> = {
@@ -55,7 +53,6 @@ export const PRODUCTS: Product[] = [
     sizes: [],
     images: ["/assets/placeholder-jersey-bola.jpg"],
     description: null,
-    placeholderNote: "Foto & detail segera hadir",
   },
   {
     id: "slot-02",
@@ -65,7 +62,6 @@ export const PRODUCTS: Product[] = [
     sizes: [],
     images: ["/assets/placeholder-jersey-futsal.jpg"],
     description: null,
-    placeholderNote: "Foto & detail segera hadir",
   },
   {
     id: "slot-04",
@@ -75,7 +71,6 @@ export const PRODUCTS: Product[] = [
     sizes: [],
     images: ["/assets/placeholder-apparel.jpg"],
     description: null,
-    placeholderNote: "Foto & detail segera hadir",
   },
 ];
 
